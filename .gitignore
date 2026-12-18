@@ -1,0 +1,18 @@
+
+# Executables
+*.exe
+*.out
+
+# Object files
+*.o
+
+# Generated preprocessor output
+*.i
+
+# IDE files
+.vscode/
+*.uvoptx
+*.uvprojx
+
+# Temporary files
+*.tmp
